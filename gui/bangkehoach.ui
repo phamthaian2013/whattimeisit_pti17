@@ -1,0 +1,642 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ui version="4.0">
+ <class>Form</class>
+ <widget class="QWidget" name="Form">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>820</width>
+    <height>510</height>
+   </rect>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QWidget {font-family: "Segoe UI", Arial; color: #4b3027;} QWidget#Form {background-color: #f7f4ef;}</string>
+  </property>
+  <property name="windowTitle">
+   <string>What time is it?</string>
+  </property>
+  <widget class="QWidget" name="widget_9">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>820</width>
+     <height>510</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QWidget#widget_9 {background-color: #f7f4ef;}</string>
+   </property>
+   <widget class="QFrame" name="widget_10">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>0</y>
+      <width>150</width>
+      <height>510</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QFrame#widget_10 {background-color: #f3e9e0; border-radius: 12px;}</string>
+    </property>
+    <widget class="QLabel" name="label_45">
+     <property name="geometry">
+      <rect>
+       <x>12</x>
+       <y>20</y>
+       <width>128</width>
+       <height>30</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">background-color: transparent; color: #4b3027; font-size: 15px; font-weight: bold;</string>
+     </property>
+     <property name="text">
+      <string>What time is it?</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignmentFlag::AlignVCenter|Qt::AlignmentFlag::AlignLeft</set>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="pushButton_33">
+     <property name="geometry">
+      <rect>
+       <x>12</x>
+       <y>70</y>
+       <width>126</width>
+       <height>32</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QPushButton {background-color: #eee4da; color: #4b3027; border: none; border-radius: 6px; font-size: 13px; padding: 2px;} QPushButton:hover {background-color: #e4d4c5;} QPushButton:disabled {color: #ab9e94; background-color: #eeeae5;}</string>
+     </property>
+     <property name="text">
+      <string>Home</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="pushButton_34">
+     <property name="geometry">
+      <rect>
+       <x>12</x>
+       <y>112</y>
+       <width>126</width>
+       <height>32</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QPushButton {background-color: #986a4b; color: white; border: none; border-radius: 6px; font-size: 13px; padding: 2px;} QPushButton:hover {background-color: #80563c;} QPushButton:disabled {color: #ab9e94; background-color: #eeeae5;}</string>
+     </property>
+     <property name="text">
+      <string>Alarm</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="pushButton_35">
+     <property name="geometry">
+      <rect>
+       <x>12</x>
+       <y>154</y>
+       <width>126</width>
+       <height>32</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QPushButton {background-color: #eee4da; color: #4b3027; border: none; border-radius: 6px; font-size: 13px; padding: 2px;} QPushButton:hover {background-color: #e4d4c5;} QPushButton:disabled {color: #ab9e94; background-color: #eeeae5;}</string>
+     </property>
+     <property name="text">
+      <string>Timer</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="pushButton_36">
+     <property name="geometry">
+      <rect>
+       <x>12</x>
+       <y>196</y>
+       <width>126</width>
+       <height>32</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QPushButton {background-color: #eee4da; color: #4b3027; border: none; border-radius: 6px; font-size: 13px; padding: 2px;} QPushButton:hover {background-color: #e4d4c5;} QPushButton:disabled {color: #ab9e94; background-color: #eeeae5;}</string>
+     </property>
+     <property name="text">
+      <string>Stopwatch</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QLabel" name="label_46">
+    <property name="geometry">
+     <rect>
+      <x>170</x>
+      <y>12</y>
+      <width>630</width>
+      <height>32</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color: transparent; color: #4b3027; font-size: 23px; font-weight: bold;</string>
+    </property>
+    <property name="text">
+     <string>Alarm</string>
+    </property>
+   </widget>
+   <widget class="QFrame" name="textEdit_5">
+    <property name="geometry">
+     <rect>
+      <x>165</x>
+      <y>55</y>
+      <width>640</width>
+      <height>250</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QFrame#textEdit_5 {background-color: #fdfcfa; border-radius: 12px;}</string>
+    </property>
+    <widget class="QLabel" name="label_47">
+     <property name="geometry">
+      <rect>
+       <x>12</x>
+       <y>8</y>
+       <width>610</width>
+       <height>24</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">background-color: transparent; color: #4b3027; font-size: 16px; font-weight: bold;</string>
+     </property>
+     <property name="text">
+      <string>Add new alarm</string>
+     </property>
+    </widget>
+    <widget class="QFrame" name="textBrowser_33">
+     <property name="geometry">
+      <rect>
+       <x>12</x>
+       <y>40</y>
+       <width>616</width>
+       <height>198</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QFrame#textBrowser_33 {background-color: #fcf5eb; border-radius: 12px;}</string>
+     </property>
+     <widget class="QLabel" name="label_48">
+      <property name="geometry">
+       <rect>
+        <x>12</x>
+        <y>8</y>
+        <width>200</width>
+        <height>20</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background-color: transparent; color: #4b3027; font-size: 13px;</string>
+      </property>
+      <property name="text">
+       <string>Time</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_50">
+      <property name="geometry">
+       <rect>
+        <x>302</x>
+        <y>8</y>
+        <width>300</width>
+        <height>20</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background-color: transparent; color: #4b3027; font-size: 13px;</string>
+      </property>
+      <property name="text">
+       <string>Label (Optional)</string>
+      </property>
+     </widget>
+     <widget class="QTimeEdit" name="timeEdit">
+      <property name="geometry">
+       <rect>
+        <x>12</x>
+        <y>31</y>
+        <width>275</width>
+        <height>34</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background-color: #ffffff; color: #4b3027; border: 1px solid #e4d4c5; border-radius: 6px; font-size: 14px; padding: 3px 7px;</string>
+      </property>
+      <property name="displayFormat">
+       <string>HH:mm</string>
+      </property>
+     </widget>
+     <widget class="QLineEdit" name="textBrowser_35">
+      <property name="geometry">
+       <rect>
+        <x>302</x>
+        <y>31</y>
+        <width>302</width>
+        <height>34</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background-color: #ffffff; color: #4b3027; border: 1px solid #e4d4c5; border-radius: 6px; font-size: 14px; padding: 3px 7px;</string>
+      </property>
+      <property name="placeholderText">
+       <string>School day</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_52">
+      <property name="geometry">
+       <rect>
+        <x>12</x>
+        <y>76</y>
+        <width>300</width>
+        <height>20</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background-color: transparent; color: #4b3027; font-size: 13px;</string>
+      </property>
+      <property name="text">
+       <string>Repeat</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="pushButton_37">
+      <property name="geometry">
+       <rect>
+        <x>12</x>
+        <y>101</y>
+        <width>40</width>
+        <height>30</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QPushButton {background-color: #eee4da; color: #4b3027; border: none; border-radius: 6px; font-size: 13px; padding: 2px;} QPushButton:hover {background-color: #e4d4c5;} QPushButton:disabled {color: #ab9e94; background-color: #eeeae5;} QPushButton:checked {background-color: #986a4b; color: white;}</string>
+      </property>
+      <property name="text">
+       <string>Mon</string>
+      </property>
+      <property name="checkable">
+       <bool>true</bool>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="pushButton_40">
+      <property name="geometry">
+       <rect>
+        <x>57</x>
+        <y>101</y>
+        <width>40</width>
+        <height>30</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QPushButton {background-color: #eee4da; color: #4b3027; border: none; border-radius: 6px; font-size: 13px; padding: 2px;} QPushButton:hover {background-color: #e4d4c5;} QPushButton:disabled {color: #ab9e94; background-color: #eeeae5;} QPushButton:checked {background-color: #986a4b; color: white;}</string>
+      </property>
+      <property name="text">
+       <string>Tue</string>
+      </property>
+      <property name="checkable">
+       <bool>true</bool>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="pushButton_45">
+      <property name="geometry">
+       <rect>
+        <x>102</x>
+        <y>101</y>
+        <width>40</width>
+        <height>30</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QPushButton {background-color: #eee4da; color: #4b3027; border: none; border-radius: 6px; font-size: 13px; padding: 2px;} QPushButton:hover {background-color: #e4d4c5;} QPushButton:disabled {color: #ab9e94; background-color: #eeeae5;} QPushButton:checked {background-color: #986a4b; color: white;}</string>
+      </property>
+      <property name="text">
+       <string>Wed</string>
+      </property>
+      <property name="checkable">
+       <bool>true</bool>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="pushButton_44">
+      <property name="geometry">
+       <rect>
+        <x>147</x>
+        <y>101</y>
+        <width>40</width>
+        <height>30</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QPushButton {background-color: #eee4da; color: #4b3027; border: none; border-radius: 6px; font-size: 13px; padding: 2px;} QPushButton:hover {background-color: #e4d4c5;} QPushButton:disabled {color: #ab9e94; background-color: #eeeae5;} QPushButton:checked {background-color: #986a4b; color: white;}</string>
+      </property>
+      <property name="text">
+       <string>Thu</string>
+      </property>
+      <property name="checkable">
+       <bool>true</bool>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="pushButton_43">
+      <property name="geometry">
+       <rect>
+        <x>192</x>
+        <y>101</y>
+        <width>40</width>
+        <height>30</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QPushButton {background-color: #eee4da; color: #4b3027; border: none; border-radius: 6px; font-size: 13px; padding: 2px;} QPushButton:hover {background-color: #e4d4c5;} QPushButton:disabled {color: #ab9e94; background-color: #eeeae5;} QPushButton:checked {background-color: #986a4b; color: white;}</string>
+      </property>
+      <property name="text">
+       <string>Fri</string>
+      </property>
+      <property name="checkable">
+       <bool>true</bool>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="pushButton_42">
+      <property name="geometry">
+       <rect>
+        <x>237</x>
+        <y>101</y>
+        <width>40</width>
+        <height>30</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QPushButton {background-color: #eee4da; color: #4b3027; border: none; border-radius: 6px; font-size: 13px; padding: 2px;} QPushButton:hover {background-color: #e4d4c5;} QPushButton:disabled {color: #ab9e94; background-color: #eeeae5;} QPushButton:checked {background-color: #986a4b; color: white;}</string>
+      </property>
+      <property name="text">
+       <string>Sat</string>
+      </property>
+      <property name="checkable">
+       <bool>true</bool>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="pushButton_41">
+      <property name="geometry">
+       <rect>
+        <x>282</x>
+        <y>101</y>
+        <width>40</width>
+        <height>30</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QPushButton {background-color: #eee4da; color: #4b3027; border: none; border-radius: 6px; font-size: 13px; padding: 2px;} QPushButton:hover {background-color: #e4d4c5;} QPushButton:disabled {color: #ab9e94; background-color: #eeeae5;} QPushButton:checked {background-color: #986a4b; color: white;}</string>
+      </property>
+      <property name="text">
+       <string>Sun</string>
+      </property>
+      <property name="checkable">
+       <bool>true</bool>
+      </property>
+     </widget>
+     <widget class="QCheckBox" name="radioButton">
+      <property name="geometry">
+       <rect>
+        <x>350</x>
+        <y>75</y>
+        <width>245</width>
+        <height>20</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background-color: transparent; color: #4b3027; font-size: 13px;</string>
+      </property>
+      <property name="text">
+       <string>Sound</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_53">
+      <property name="geometry">
+       <rect>
+        <x>370</x>
+        <y>93</y>
+        <width>230</width>
+        <height>16</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background-color: transparent; color: #795b49; font-size: 12px;</string>
+      </property>
+      <property name="text">
+       <string>Play alarm sound</string>
+      </property>
+     </widget>
+     <widget class="QCheckBox" name="radioButton_2">
+      <property name="geometry">
+       <rect>
+        <x>350</x>
+        <y>111</y>
+        <width>245</width>
+        <height>20</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background-color: transparent; color: #4b3027; font-size: 13px;</string>
+      </property>
+      <property name="text">
+       <string>Snooze</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_54">
+      <property name="geometry">
+       <rect>
+        <x>370</x>
+        <y>129</y>
+        <width>230</width>
+        <height>16</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background-color: transparent; color: #795b49; font-size: 12px;</string>
+      </property>
+      <property name="text">
+       <string>Snooze for 5 minutes</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="pushButton_46">
+      <property name="geometry">
+       <rect>
+        <x>12</x>
+        <y>153</y>
+        <width>592</width>
+        <height>33</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QPushButton {background-color: #986a4b; color: white; border: none; border-radius: 6px; font-size: 13px; padding: 2px;} QPushButton:hover {background-color: #80563c;} QPushButton:disabled {color: #ab9e94; background-color: #eeeae5;}</string>
+      </property>
+      <property name="text">
+       <string>Add alarm</string>
+      </property>
+      <property name="enabled">
+       <bool>false</bool>
+      </property>
+     </widget>
+    </widget>
+   </widget>
+   <widget class="QFrame" name="textBrowser_34">
+    <property name="geometry">
+     <rect>
+      <x>165</x>
+      <y>315</y>
+      <width>415</width>
+      <height>185</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QFrame#textBrowser_34 {background-color: #fdfcfa; border-radius: 12px;}</string>
+    </property>
+    <widget class="QLabel" name="label_49">
+     <property name="geometry">
+      <rect>
+       <x>12</x>
+       <y>8</y>
+       <width>300</width>
+       <height>25</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">background-color: transparent; color: #4b3027; font-size: 16px; font-weight: bold;</string>
+     </property>
+     <property name="text">
+      <string>Upcoming Alarms</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="pushButton_39">
+     <property name="geometry">
+      <rect>
+       <x>325</x>
+       <y>9</y>
+       <width>78</width>
+       <height>25</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QPushButton {background-color: #eee4da; color: #4b3027; border: none; border-radius: 6px; font-size: 13px; padding: 2px;} QPushButton:hover {background-color: #e4d4c5;} QPushButton:disabled {color: #ab9e94; background-color: #eeeae5;}</string>
+     </property>
+     <property name="text">
+      <string>Demo</string>
+     </property>
+     <property name="enabled">
+      <bool>false</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_56">
+     <property name="geometry">
+      <rect>
+       <x>12</x>
+       <y>43</y>
+       <width>391</width>
+       <height>128</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">background-color: #fcf5eb; border-radius: 8px; color: #795b49; font-size: 13px;</string>
+     </property>
+     <property name="text">
+      <string>Alarm is a demo.
+Scheduling is not implemented yet.</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignmentFlag::AlignCenter</set>
+     </property>
+     <property name="wordWrap">
+      <bool>true</bool>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QFrame" name="textBrowser_36">
+    <property name="geometry">
+     <rect>
+      <x>590</x>
+      <y>315</y>
+      <width>215</width>
+      <height>185</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QFrame#textBrowser_36 {background-color: #fdfcfa; border-radius: 12px;}</string>
+    </property>
+    <widget class="QLabel" name="label_51">
+     <property name="geometry">
+      <rect>
+       <x>12</x>
+       <y>8</y>
+       <width>191</width>
+       <height>25</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">background-color: transparent; color: #4b3027; font-size: 16px; font-weight: bold;</string>
+     </property>
+     <property name="text">
+      <string>Quick Actions</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="pushButton_38">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>43</y>
+       <width>195</width>
+       <height>32</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QPushButton {background-color: #eee4da; color: #4b3027; border: none; border-radius: 6px; font-size: 13px; padding: 2px;} QPushButton:hover {background-color: #e4d4c5;} QPushButton:disabled {color: #ab9e94; background-color: #eeeae5;}</string>
+     </property>
+     <property name="text">
+      <string>Edit Alarm</string>
+     </property>
+     <property name="enabled">
+      <bool>false</bool>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="pushButton_47">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>86</y>
+       <width>195</width>
+       <height>32</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QPushButton {background-color: #eee4da; color: #4b3027; border: none; border-radius: 6px; font-size: 13px; padding: 2px;} QPushButton:hover {background-color: #e4d4c5;} QPushButton:disabled {color: #ab9e94; background-color: #eeeae5;}</string>
+     </property>
+     <property name="text">
+      <string>Duplicate alarm</string>
+     </property>
+     <property name="enabled">
+      <bool>false</bool>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="pushButton_48">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>129</y>
+       <width>195</width>
+       <height>32</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QPushButton {background-color: #eee4da; color: #4b3027; border: none; border-radius: 6px; font-size: 13px; padding: 2px;} QPushButton:hover {background-color: #e4d4c5;} QPushButton:disabled {color: #ab9e94; background-color: #eeeae5;}</string>
+     </property>
+     <property name="text">
+      <string>Delete Alarm</string>
+     </property>
+     <property name="enabled">
+      <bool>false</bool>
+     </property>
+    </widget>
+   </widget>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

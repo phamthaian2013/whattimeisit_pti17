@@ -1,0 +1,916 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>820</width>
+    <height>510</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>What time is it?</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <property name="styleSheet">
+    <string notr="true">QWidget {font-family: "Segoe UI", Arial; color: #4b3027;} QWidget#centralwidget {background-color: #f7f4ef;}</string>
+   </property>
+   <widget class="QFrame" name="sidebar">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>0</y>
+      <width>150</width>
+      <height>510</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QFrame#sidebar {background-color: #f3e9e0; border-radius: 12px;}</string>
+    </property>
+    <widget class="QLabel" name="brand">
+     <property name="geometry">
+      <rect>
+       <x>12</x>
+       <y>20</y>
+       <width>128</width>
+       <height>30</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">background-color: transparent; color: #4b3027; font-size: 15px; font-weight: bold;</string>
+     </property>
+     <property name="text">
+      <string>What time is it?</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignmentFlag::AlignVCenter|Qt::AlignmentFlag::AlignLeft</set>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="btn_home">
+     <property name="geometry">
+      <rect>
+       <x>12</x>
+       <y>70</y>
+       <width>126</width>
+       <height>32</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QPushButton {background-color: #986a4b; color: white; border: none; border-radius: 6px; font-size: 13px; padding: 2px;} QPushButton:hover {background-color: #80563c;} QPushButton:disabled {color: #ab9e94; background-color: #eeeae5;}</string>
+     </property>
+     <property name="text">
+      <string>Home</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="btn_alarm">
+     <property name="geometry">
+      <rect>
+       <x>12</x>
+       <y>112</y>
+       <width>126</width>
+       <height>32</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QPushButton {background-color: #eee4da; color: #4b3027; border: none; border-radius: 6px; font-size: 13px; padding: 2px;} QPushButton:hover {background-color: #e4d4c5;} QPushButton:disabled {color: #ab9e94; background-color: #eeeae5;}</string>
+     </property>
+     <property name="text">
+      <string>Alarm</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="btn_timer">
+     <property name="geometry">
+      <rect>
+       <x>12</x>
+       <y>154</y>
+       <width>126</width>
+       <height>32</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QPushButton {background-color: #eee4da; color: #4b3027; border: none; border-radius: 6px; font-size: 13px; padding: 2px;} QPushButton:hover {background-color: #e4d4c5;} QPushButton:disabled {color: #ab9e94; background-color: #eeeae5;}</string>
+     </property>
+     <property name="text">
+      <string>Timer</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="btn_stopwatch">
+     <property name="geometry">
+      <rect>
+       <x>12</x>
+       <y>196</y>
+       <width>126</width>
+       <height>32</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QPushButton {background-color: #eee4da; color: #4b3027; border: none; border-radius: 6px; font-size: 13px; padding: 2px;} QPushButton:hover {background-color: #e4d4c5;} QPushButton:disabled {color: #ab9e94; background-color: #eeeae5;}</string>
+     </property>
+     <property name="text">
+      <string>Stopwatch</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QLabel" name="page_title">
+    <property name="geometry">
+     <rect>
+      <x>170</x>
+      <y>12</y>
+      <width>630</width>
+      <height>32</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color: transparent; color: #4b3027; font-size: 23px; font-weight: bold;</string>
+    </property>
+    <property name="text">
+     <string>WHAT TIME IS IT?</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignmentFlag::AlignVCenter|Qt::AlignmentFlag::AlignLeft</set>
+    </property>
+   </widget>
+   <widget class="QFrame" name="intro">
+    <property name="geometry">
+     <rect>
+      <x>165</x>
+      <y>50</y>
+      <width>640</width>
+      <height>50</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QFrame#intro {background-color: #fdfcfa; border-radius: 12px;}</string>
+    </property>
+    <widget class="QLabel" name="intro_title">
+     <property name="geometry">
+      <rect>
+       <x>12</x>
+       <y>2</y>
+       <width>610</width>
+       <height>22</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">background-color: transparent; color: #4b3027; font-size: 16px; font-weight: bold;</string>
+     </property>
+     <property name="text">
+      <string>Home</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignmentFlag::AlignVCenter|Qt::AlignmentFlag::AlignLeft</set>
+     </property>
+    </widget>
+    <widget class="QLabel" name="intro_text">
+     <property name="geometry">
+      <rect>
+       <x>12</x>
+       <y>24</y>
+       <width>610</width>
+       <height>20</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">background-color: transparent; color: #8a7467; font-size: 12px; font-weight: normal;</string>
+     </property>
+     <property name="text">
+      <string>Check the time in different cities and use the tools below.</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignmentFlag::AlignVCenter|Qt::AlignmentFlag::AlignLeft</set>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QFrame" name="world">
+    <property name="geometry">
+     <rect>
+      <x>165</x>
+      <y>110</y>
+      <width>640</width>
+      <height>190</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QFrame#world {background-color: #fdfcfa; border-radius: 12px;}</string>
+    </property>
+    <widget class="QLabel" name="world_title">
+     <property name="geometry">
+      <rect>
+       <x>12</x>
+       <y>5</y>
+       <width>300</width>
+       <height>22</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">background-color: transparent; color: #4b3027; font-size: 16px; font-weight: bold;</string>
+     </property>
+     <property name="text">
+      <string>World Clocks</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignmentFlag::AlignVCenter|Qt::AlignmentFlag::AlignLeft</set>
+     </property>
+    </widget>
+    <widget class="QFrame" name="card_local">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>32</y>
+       <width>150</width>
+       <height>150</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QFrame#card_local {background-color: #fcf2e6; border-radius: 12px;}</string>
+     </property>
+     <widget class="QLabel" name="city_local">
+      <property name="geometry">
+       <rect>
+        <x>2</x>
+        <y>2</y>
+        <width>146</width>
+        <height>22</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background-color: transparent; color: #4b3027; font-size: 12px; font-weight: bold;</string>
+      </property>
+      <property name="text">
+       <string>Local Time</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignmentFlag::AlignCenter</set>
+      </property>
+     </widget>
+     <widget class="QLabel" name="face_local">
+      <property name="geometry">
+       <rect>
+        <x>34</x>
+        <y>25</y>
+        <width>82</width>
+        <height>82</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background-color: transparent; color: #4b3027; font-size: 13px; font-weight: normal;</string>
+      </property>
+      <property name="text">
+       <string />
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignmentFlag::AlignCenter</set>
+      </property>
+     </widget>
+     <widget class="QLabel" name="time_local">
+      <property name="geometry">
+       <rect>
+        <x>2</x>
+        <y>108</y>
+        <width>146</width>
+        <height>22</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background-color: transparent; color: #4b3027; font-size: 15px; font-weight: bold;</string>
+      </property>
+      <property name="text">
+       <string>00:00:00</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignmentFlag::AlignCenter</set>
+      </property>
+     </widget>
+     <widget class="QLabel" name="date_local">
+      <property name="geometry">
+       <rect>
+        <x>2</x>
+        <y>130</y>
+        <width>146</width>
+        <height>18</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background-color: transparent; color: #8a7467; font-size: 11px; font-weight: normal;</string>
+      </property>
+      <property name="text">
+       <string>--</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignmentFlag::AlignCenter</set>
+      </property>
+     </widget>
+    </widget>
+    <widget class="QFrame" name="card_paris">
+     <property name="geometry">
+      <rect>
+       <x>165</x>
+       <y>32</y>
+       <width>150</width>
+       <height>150</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QFrame#card_paris {background-color: #f0f4f7; border-radius: 12px;}</string>
+     </property>
+     <widget class="QLabel" name="city_paris">
+      <property name="geometry">
+       <rect>
+        <x>2</x>
+        <y>2</y>
+        <width>146</width>
+        <height>22</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background-color: transparent; color: #4b3027; font-size: 12px; font-weight: bold;</string>
+      </property>
+      <property name="text">
+       <string>Paris, France</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignmentFlag::AlignCenter</set>
+      </property>
+     </widget>
+     <widget class="QLabel" name="face_paris">
+      <property name="geometry">
+       <rect>
+        <x>34</x>
+        <y>25</y>
+        <width>82</width>
+        <height>82</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background-color: transparent; color: #4b3027; font-size: 13px; font-weight: normal;</string>
+      </property>
+      <property name="text">
+       <string />
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignmentFlag::AlignCenter</set>
+      </property>
+     </widget>
+     <widget class="QLabel" name="time_paris">
+      <property name="geometry">
+       <rect>
+        <x>2</x>
+        <y>108</y>
+        <width>146</width>
+        <height>22</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background-color: transparent; color: #4b3027; font-size: 15px; font-weight: bold;</string>
+      </property>
+      <property name="text">
+       <string>00:00:00</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignmentFlag::AlignCenter</set>
+      </property>
+     </widget>
+     <widget class="QLabel" name="date_paris">
+      <property name="geometry">
+       <rect>
+        <x>2</x>
+        <y>130</y>
+        <width>146</width>
+        <height>18</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background-color: transparent; color: #8a7467; font-size: 11px; font-weight: normal;</string>
+      </property>
+      <property name="text">
+       <string>--</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignmentFlag::AlignCenter</set>
+      </property>
+     </widget>
+    </widget>
+    <widget class="QFrame" name="card_london">
+     <property name="geometry">
+      <rect>
+       <x>320</x>
+       <y>32</y>
+       <width>150</width>
+       <height>150</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QFrame#card_london {background-color: #f3f5f0; border-radius: 12px;}</string>
+     </property>
+     <widget class="QLabel" name="city_london">
+      <property name="geometry">
+       <rect>
+        <x>2</x>
+        <y>2</y>
+        <width>146</width>
+        <height>22</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background-color: transparent; color: #4b3027; font-size: 12px; font-weight: bold;</string>
+      </property>
+      <property name="text">
+       <string>London, England</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignmentFlag::AlignCenter</set>
+      </property>
+     </widget>
+     <widget class="QLabel" name="face_london">
+      <property name="geometry">
+       <rect>
+        <x>34</x>
+        <y>25</y>
+        <width>82</width>
+        <height>82</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background-color: transparent; color: #4b3027; font-size: 13px; font-weight: normal;</string>
+      </property>
+      <property name="text">
+       <string />
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignmentFlag::AlignCenter</set>
+      </property>
+     </widget>
+     <widget class="QLabel" name="time_london">
+      <property name="geometry">
+       <rect>
+        <x>2</x>
+        <y>108</y>
+        <width>146</width>
+        <height>22</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background-color: transparent; color: #4b3027; font-size: 15px; font-weight: bold;</string>
+      </property>
+      <property name="text">
+       <string>00:00:00</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignmentFlag::AlignCenter</set>
+      </property>
+     </widget>
+     <widget class="QLabel" name="date_london">
+      <property name="geometry">
+       <rect>
+        <x>2</x>
+        <y>130</y>
+        <width>146</width>
+        <height>18</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background-color: transparent; color: #8a7467; font-size: 11px; font-weight: normal;</string>
+      </property>
+      <property name="text">
+       <string>--</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignmentFlag::AlignCenter</set>
+      </property>
+     </widget>
+    </widget>
+    <widget class="QFrame" name="card_tokyo">
+     <property name="geometry">
+      <rect>
+       <x>475</x>
+       <y>32</y>
+       <width>150</width>
+       <height>150</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QFrame#card_tokyo {background-color: #faf1ec; border-radius: 12px;}</string>
+     </property>
+     <widget class="QLabel" name="city_tokyo">
+      <property name="geometry">
+       <rect>
+        <x>2</x>
+        <y>2</y>
+        <width>146</width>
+        <height>22</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background-color: transparent; color: #4b3027; font-size: 12px; font-weight: bold;</string>
+      </property>
+      <property name="text">
+       <string>Tokyo, Japan</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignmentFlag::AlignCenter</set>
+      </property>
+     </widget>
+     <widget class="QLabel" name="face_tokyo">
+      <property name="geometry">
+       <rect>
+        <x>34</x>
+        <y>25</y>
+        <width>82</width>
+        <height>82</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background-color: transparent; color: #4b3027; font-size: 13px; font-weight: normal;</string>
+      </property>
+      <property name="text">
+       <string />
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignmentFlag::AlignCenter</set>
+      </property>
+     </widget>
+     <widget class="QLabel" name="time_tokyo">
+      <property name="geometry">
+       <rect>
+        <x>2</x>
+        <y>108</y>
+        <width>146</width>
+        <height>22</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background-color: transparent; color: #4b3027; font-size: 15px; font-weight: bold;</string>
+      </property>
+      <property name="text">
+       <string>00:00:00</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignmentFlag::AlignCenter</set>
+      </property>
+     </widget>
+     <widget class="QLabel" name="date_tokyo">
+      <property name="geometry">
+       <rect>
+        <x>2</x>
+        <y>130</y>
+        <width>146</width>
+        <height>18</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background-color: transparent; color: #8a7467; font-size: 11px; font-weight: normal;</string>
+      </property>
+      <property name="text">
+       <string>--</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignmentFlag::AlignCenter</set>
+      </property>
+     </widget>
+    </widget>
+   </widget>
+   <widget class="QFrame" name="current_card">
+    <property name="geometry">
+     <rect>
+      <x>165</x>
+      <y>310</y>
+      <width>200</width>
+      <height>190</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QFrame#current_card {background-color: #fdfcfa; border-radius: 12px;}</string>
+    </property>
+    <widget class="QLabel" name="current_title">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>8</y>
+       <width>180</width>
+       <height>24</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">background-color: transparent; color: #4b3027; font-size: 16px; font-weight: bold;</string>
+     </property>
+     <property name="text">
+      <string>Current Time</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignmentFlag::AlignVCenter|Qt::AlignmentFlag::AlignLeft</set>
+     </property>
+    </widget>
+    <widget class="QLabel" name="current_time">
+     <property name="geometry">
+      <rect>
+       <x>5</x>
+       <y>47</y>
+       <width>190</width>
+       <height>52</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">background-color: transparent; color: #4b3027; font-size: 30px; font-weight: bold;</string>
+     </property>
+     <property name="text">
+      <string>00:00:00</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignmentFlag::AlignCenter</set>
+     </property>
+    </widget>
+    <widget class="QLabel" name="current_date">
+     <property name="geometry">
+      <rect>
+       <x>5</x>
+       <y>103</y>
+       <width>190</width>
+       <height>30</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">background-color: transparent; color: #8a7467; font-size: 13px; font-weight: normal;</string>
+     </property>
+     <property name="text">
+      <string>--</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignmentFlag::AlignCenter</set>
+     </property>
+    </widget>
+    <widget class="QLabel" name="current_note">
+     <property name="geometry">
+      <rect>
+       <x>5</x>
+       <y>145</y>
+       <width>190</width>
+       <height>28</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">background-color: transparent; color: #8a7467; font-size: 12px; font-weight: normal;</string>
+     </property>
+     <property name="text">
+      <string>Local system time</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignmentFlag::AlignCenter</set>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QFrame" name="alarm_card">
+    <property name="geometry">
+     <rect>
+      <x>375</x>
+      <y>310</y>
+      <width>205</width>
+      <height>88</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QFrame#alarm_card {background-color: #fdfcfa; border-radius: 12px;}</string>
+    </property>
+    <widget class="QLabel" name="alarm_title">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>3</y>
+       <width>185</width>
+       <height>20</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">background-color: transparent; color: #4b3027; font-size: 15px; font-weight: bold;</string>
+     </property>
+     <property name="text">
+      <string>Alarm</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignmentFlag::AlignVCenter|Qt::AlignmentFlag::AlignLeft</set>
+     </property>
+    </widget>
+    <widget class="QLabel" name="alarm_note">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>24</y>
+       <width>185</width>
+       <height>20</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">background-color: transparent; color: #8a7467; font-size: 12px; font-weight: normal;</string>
+     </property>
+     <property name="text">
+      <string>Open alarm screen</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignmentFlag::AlignVCenter|Qt::AlignmentFlag::AlignLeft</set>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="home_alarm">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>49</y>
+       <width>185</width>
+       <height>29</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QPushButton {background-color: #eee4da; color: #4b3027; border: none; border-radius: 6px; font-size: 13px; padding: 2px;} QPushButton:hover {background-color: #e4d4c5;} QPushButton:disabled {color: #ab9e94; background-color: #eeeae5;}</string>
+     </property>
+     <property name="text">
+      <string>Open Alarm</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QFrame" name="timer_card">
+    <property name="geometry">
+     <rect>
+      <x>375</x>
+      <y>405</y>
+      <width>205</width>
+      <height>95</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QFrame#timer_card {background-color: #fdfcfa; border-radius: 12px;}</string>
+    </property>
+    <widget class="QLabel" name="timer_title">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>3</y>
+       <width>185</width>
+       <height>20</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">background-color: transparent; color: #4b3027; font-size: 15px; font-weight: bold;</string>
+     </property>
+     <property name="text">
+      <string>Timer</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignmentFlag::AlignVCenter|Qt::AlignmentFlag::AlignLeft</set>
+     </property>
+    </widget>
+    <widget class="QLabel" name="home_timer_time">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>25</y>
+       <width>185</width>
+       <height>30</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">background-color: transparent; color: #4b3027; font-size: 23px; font-weight: bold;</string>
+     </property>
+     <property name="text">
+      <string>00:10:00</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignmentFlag::AlignCenter</set>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="home_timer_start">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>60</y>
+       <width>86</width>
+       <height>27</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QPushButton {background-color: #986a4b; color: white; border: none; border-radius: 6px; font-size: 13px; padding: 2px;} QPushButton:hover {background-color: #80563c;} QPushButton:disabled {color: #ab9e94; background-color: #eeeae5;}</string>
+     </property>
+     <property name="text">
+      <string>Start</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="home_timer_reset">
+     <property name="geometry">
+      <rect>
+       <x>101</x>
+       <y>60</y>
+       <width>94</width>
+       <height>27</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QPushButton {background-color: #eee4da; color: #4b3027; border: none; border-radius: 6px; font-size: 13px; padding: 2px;} QPushButton:hover {background-color: #e4d4c5;} QPushButton:disabled {color: #ab9e94; background-color: #eeeae5;}</string>
+     </property>
+     <property name="text">
+      <string>Reset</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QFrame" name="stopwatch_card">
+    <property name="geometry">
+     <rect>
+      <x>590</x>
+      <y>310</y>
+      <width>215</width>
+      <height>190</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QFrame#stopwatch_card {background-color: #fdfcfa; border-radius: 12px;}</string>
+    </property>
+    <widget class="QLabel" name="stop_title">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>8</y>
+       <width>195</width>
+       <height>24</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">background-color: transparent; color: #4b3027; font-size: 16px; font-weight: bold;</string>
+     </property>
+     <property name="text">
+      <string>Stopwatch</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignmentFlag::AlignVCenter|Qt::AlignmentFlag::AlignLeft</set>
+     </property>
+    </widget>
+    <widget class="QLabel" name="home_stopwatch_time">
+     <property name="geometry">
+      <rect>
+       <x>5</x>
+       <y>45</y>
+       <width>205</width>
+       <height>46</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">background-color: transparent; color: #4b3027; font-size: 25px; font-weight: bold;</string>
+     </property>
+     <property name="text">
+      <string>00:00:00.00</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignmentFlag::AlignCenter</set>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="home_stopwatch_start">
+     <property name="geometry">
+      <rect>
+       <x>12</x>
+       <y>99</y>
+       <width>191</width>
+       <height>32</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QPushButton {background-color: #986a4b; color: white; border: none; border-radius: 6px; font-size: 13px; padding: 2px;} QPushButton:hover {background-color: #80563c;} QPushButton:disabled {color: #ab9e94; background-color: #eeeae5;}</string>
+     </property>
+     <property name="text">
+      <string>Start</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="home_stopwatch_pause">
+     <property name="geometry">
+      <rect>
+       <x>12</x>
+       <y>139</y>
+       <width>91</width>
+       <height>32</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QPushButton {background-color: #eee4da; color: #4b3027; border: none; border-radius: 6px; font-size: 13px; padding: 2px;} QPushButton:hover {background-color: #e4d4c5;} QPushButton:disabled {color: #ab9e94; background-color: #eeeae5;}</string>
+     </property>
+     <property name="text">
+      <string>Pause</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="home_stopwatch_reset">
+     <property name="geometry">
+      <rect>
+       <x>112</x>
+       <y>139</y>
+       <width>91</width>
+       <height>32</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QPushButton {background-color: #eee4da; color: #4b3027; border: none; border-radius: 6px; font-size: 13px; padding: 2px;} QPushButton:hover {background-color: #e4d4c5;} QPushButton:disabled {color: #ab9e94; background-color: #eeeae5;}</string>
+     </property>
+     <property name="text">
+      <string>Reset</string>
+     </property>
+    </widget>
+   </widget>
+  </widget>
+ </widget>
+ <resources />
+ <connections />
+</ui>
